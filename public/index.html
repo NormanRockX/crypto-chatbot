@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crypto Agent — AI Chatbot</title>
+  <meta name="description" content="AI-powered crypto chatbot combining OKX and Binance skills for token prices, rankings, audits, and more.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <!-- Header -->
+    <header class="header" id="header">
+      <div class="header-left">
+        <div class="logo-glow">🤖</div>
+        <div>
+          <h1>Crypto Agent</h1>
+          <p class="subtitle">OKX · Binance · Multi-Chain</p>
+        </div>
+      </div>
+      <div class="header-right">
+        <span class="status-dot"></span>
+        <span class="status-text">Online</span>
+      </div>
+    </header>
+
+    <!-- Quick Actions -->
+    <div class="quick-actions" id="quickActions">
+      <button class="action-btn" data-query="What's the price of BNB?">💰 Price</button>
+      <button class="action-btn" data-query="What's trending on BSC?">🔥 Trending</button>
+      <button class="action-btn" data-query="Search for PEPE">🔍 Search</button>
+      <button class="action-btn" data-query="Smart money inflow on BSC">🐋 Smart Money</button>
+      <button class="action-btn" data-query="Top meme tokens">🚀 Meme</button>
+      <button class="action-btn" data-query="Show trading signals">📡 Signals</button>
+    </div>
+
+    <!-- Messages -->
+    <main class="messages" id="messages">
+      <div class="message bot">
+        <div class="avatar">🤖</div>
+        <div class="bubble">
+          <p>Hey! I'm your <strong>Crypto Agent</strong>. I can check token prices, find trending tokens, audit contracts, and more.</p>
+          <p>Try asking me something or use the quick actions above! 👆</p>
+        </div>
+      </div>
+    </main>
+
+    <!-- Input -->
+    <footer class="input-area" id="inputArea">
+      <div class="input-wrapper">
+        <input type="text" id="chatInput" placeholder="Ask about any token, trend, or contract..." autocomplete="off" />
+        <button id="sendBtn" title="Send">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 2L11 13"></path>
+            <path d="M22 2L15 22L11 13L2 9L22 2Z"></path>
+          </svg>
+        </button>
+      </div>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
